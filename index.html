@@ -40,19 +40,24 @@ a{color:inherit}
 
 /* Google Drive video player */
 .video-container{
+position:relative;
 width:100%;
-aspect-ratio:16/9;
+padding-top:56.25%;
 overflow:hidden;
 background:#101510;
 border:1px solid #526057;
 border-radius:4px;
 }
 .video-container iframe{
+position:absolute;
+top:0;
+left:0;
 width:100%;
 height:100%;
 border:0;
 display:block;
 }
+.film-fallback{display:inline-flex;align-items:center;gap:9px;margin-top:14px;background:none;color:#e4dccd;border:1px solid #526057;border-radius:99px;padding:11px 18px;font-size:12px;text-decoration:none}
 
 .film-note{display:flex;justify-content:space-between;gap:20px;color:#c3b9a8;margin-top:15px;font-size:12px}
 .audio-toggle{background:none;color:inherit;border:1px solid currentColor;border-radius:99px;padding:10px 16px;font:inherit;cursor:pointer}
@@ -98,6 +103,9 @@ display:block;
 .section-head{display:block}
 .film-note{display:block}
 .film-note span{display:block;margin-top:9px}
+.film{padding-top:72px;padding-bottom:72px}
+.video-container{padding-bottom:62px;min-height:260px}
+.film-fallback{display:flex;justify-content:center;margin-top:16px}
 .letter{font-size:16px;line-height:1.85}
 .gallery{columns:2 140px;column-gap:9px}
 .tile{margin-bottom:9px}
@@ -136,11 +144,15 @@ display:block;
 <div class="video-container">
 <iframe
 src="https://drive.google.com/file/d/1cI01JhJlheVAkPHDhtHy70wNp8uHH5P1/preview"
-allow="autoplay; fullscreen"
+title="Our year, in motion"
+allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
 allowfullscreen
-loading="lazy">
+webkitallowfullscreen
+mozallowfullscreen>
 </iframe>
 </div>
+
+<a class="film-fallback" href="https://drive.google.com/file/d/1cI01JhJlheVAkPHDhtHy70wNp8uHH5P1/view" target="_blank" rel="noopener"><span>Watch fullscreen on Drive</span><span>↗</span></a>
 
 <div class="film-note">
 <span>A little film made from the moments you kept.</span>
