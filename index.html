@@ -1,0 +1,287 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eee8dc">
+<title>A year that became ours · 2026</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+
+:root{--paper:#eee8dc;--ink:#26372f;--muted:#756f63;--rust:#a35e49;--line:#cfc5b5;--dark:#202a24}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}
+a{color:inherit}
+.mono{font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.13em;font-size:10px}
+
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:28px clamp(22px,6vw,90px) 36px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 32%,#d8c7b1 0,transparent 37%),var(--paper)}
+.topline{display:flex;justify-content:space-between;color:var(--muted)}
+.hero-main{max-width:1000px;margin:8vh auto 9vh;width:100%;position:relative}
+.eyebrow{color:var(--rust);margin-bottom:28px}
+.hero h1{font:500 clamp(58px,10vw,142px)/.92 'Playfair Display',serif;letter-spacing:-.055em;margin:0;max-width:950px}
+.hero h1 em{color:var(--rust);font-weight:500}
+.hero-sub{font:italic 22px 'Playfair Display',serif;color:#625f55;margin-top:32px}
+.open{display:inline-flex;gap:18px;align-items:center;margin-top:42px;border:1px solid var(--ink);border-radius:99px;padding:14px 22px;text-decoration:none;font-size:12px;letter-spacing:.08em;text-transform:uppercase;transition:.25s}
+.open:hover{background:var(--ink);color:var(--paper)}
+.hero-foot{display:flex;justify-content:space-between;color:var(--muted)}
+.stamp{position:absolute;right:2vw;bottom:12%;font:italic 18px 'Playfair Display';transform:rotate(-9deg);color:var(--rust);border:1px solid var(--rust);padding:18px 24px;border-radius:50%;opacity:.8}
+
+.section{padding:110px clamp(22px,8vw,120px);max-width:1500px;margin:auto}
+.section-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:46px}
+.section h2{font:500 clamp(38px,5vw,68px)/1.04 'Playfair Display';letter-spacing:-.035em;margin:10px 0}
+.intro-copy{font:italic 21px/1.6 'Playfair Display';max-width:600px;color:#5d5b52}
+
+.film{background:var(--dark);color:var(--paper);padding:100px clamp(22px,8vw,120px)}
+.film-inner{max-width:1200px;margin:auto}
+.film h2{font:500 clamp(40px,6vw,76px)/1 'Playfair Display';margin:16px 0 30px}
+
+/* Google Drive video player */
+.video-container{
+width:100%;
+aspect-ratio:16/9;
+overflow:hidden;
+background:#101510;
+border:1px solid #526057;
+border-radius:4px;
+}
+.video-container iframe{
+width:100%;
+height:100%;
+border:0;
+display:block;
+}
+
+.film-note{display:flex;justify-content:space-between;gap:20px;color:#c3b9a8;margin-top:15px;font-size:12px}
+.audio-toggle{background:none;color:inherit;border:1px solid currentColor;border-radius:99px;padding:10px 16px;font:inherit;cursor:pointer}
+
+.timeline{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;margin:28px 0 50px}
+.month{grid-column:span 3;border:1px solid var(--line);padding:16px 14px;text-align:left;background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+.month:hover,.month.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.month b{display:block;font:italic 25px 'Playfair Display';font-weight:500}
+.month small{font:10px 'DM Mono';opacity:.7}
+
+.gallery{columns:3 250px;column-gap:16px}
+.tile{break-inside:avoid;margin:0 0 16px;position:relative;cursor:pointer;background:#ddd2c2;overflow:hidden}
+.tile img{width:100%;height:auto;display:block;transition:transform .5s;min-height:140px;object-fit:cover}
+.tile:hover img{transform:scale(1.025)}
+.tile figcaption{display:flex;justify-content:space-between;padding:9px 10px;font:10px 'DM Mono';color:#5d584f}
+.tile .play{position:absolute;top:12px;right:12px;border:1px solid #fff9;color:white;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;background:#202a2477}
+
+.letter-section{background:#e4dbcd;max-width:none}
+.letter-wrap{max-width:850px;margin:auto}
+.letter-title{font:italic 19px 'Playfair Display';color:var(--rust)}
+.letter{font:17px/1.95 'Playfair Display',serif;white-space:pre-wrap;color:#373b33;margin-top:45px}
+.letter p{margin:0 0 1.35em}
+.letter strong{font-weight:600}
+.letter-cta{border-top:1px solid var(--line);margin-top:70px;padding-top:22px;font:italic 23px 'Playfair Display';color:var(--rust)}
+
+.end{min-height:70vh;background:#26372f;color:var(--paper);display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 24px}
+.end h2{font:italic 500 clamp(42px,7vw,90px)/1.1 'Playfair Display';max-width:850px;margin:0 auto 30px}
+.end p{font:11px 'DM Mono';letter-spacing:.15em;color:#c7b9a7}
+
+.modal{position:fixed;inset:0;background:#111d;z-index:9;display:none;align-items:center;justify-content:center;padding:24px}
+.modal.opened{display:flex}
+.modal img,.modal video{max-width:min(94vw,1100px);max-height:86vh}
+.modal button{position:absolute;top:22px;right:24px;background:none;border:1px solid white;color:white;padding:10px 14px;cursor:pointer}
+.hidden{display:none!important}
+
+@media(max-width:700px){
+.hero{min-height:90svh}
+.stamp{right:4%;bottom:8%;font-size:13px;padding:12px 16px}
+.timeline{grid-template-columns:repeat(3,1fr)}
+.month{grid-column:span 1;padding:12px 9px}
+.month b{font-size:19px}
+.section{padding-top:75px;padding-bottom:75px}
+.section-head{display:block}
+.film-note{display:block}
+.film-note span{display:block;margin-top:9px}
+.letter{font-size:16px;line-height:1.85}
+.gallery{columns:2 140px;column-gap:9px}
+.tile{margin-bottom:9px}
+.tile figcaption{font-size:8px;padding:7px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+<div class="topline mono">
+<span>A year kept close · 2026</span>
+<span>Made with love, by Yuri</span>
+</div>
+
+<div class="hero-main">
+<div class="eyebrow mono">A digital time capsule · 01—12 / 2026</div>
+<h1>A year that<br><em>became ours.</em></h1>
+<div class="hero-sub">89 little pieces of a year I never want to forget.</div>
+<a class="open" href="#film">Open our year <span>↘</span></a>
+<div class="stamp">for<br>Ananya ♡</div>
+</div>
+
+<div class="hero-foot mono">
+<span>Somewhere between all the ordinary days</span>
+<span>Scroll to remember ↓</span>
+</div>
+</header>
+
+<section class="film" id="film">
+<div class="film-inner">
+<div class="mono" style="color:#c58d75">The year, in motion · 01</div>
+<h2>Press play on us.</h2>
+
+<div class="video-container">
+<iframe
+src="https://drive.google.com/file/d/1cI01JhJlheVAkPHDhtHy70wNp8uHH5P1/preview"
+allow="autoplay; fullscreen"
+allowfullscreen
+loading="lazy">
+</iframe>
+</div>
+
+<div class="film-note">
+<span>A little film made from the moments you kept.</span>
+<span>Soundtrack · Mann Mera — Gajendra Verma</span>
+</div>
+
+<div style="margin-top:20px">
+<button class="audio-toggle" id="songBtn">Play Mann Mera ♫</button>
+<audio id="song" src="mann-mera.mp3" preload="none"></audio>
+<span class="mono" style="margin-left:12px;color:#c3b9a8">Listen separately while you wander</span>
+</div>
+</div>
+</section>
+
+<section class="section" id="memories">
+<div class="section-head">
+<div>
+<div class="mono" style="color:var(--rust)">The archive · 02</div>
+<h2>Little pieces of us.</h2>
+</div>
+<div class="intro-copy">
+Not every moment needs a big story. Some of my favourite things are simply the days that happened, and the fact that they happened with you.
+</div>
+</div>
+
+<div class="timeline" id="months"></div>
+<div class="gallery" id="gallery"></div>
+</section>
+
+<section class="section letter-section" id="letter">
+<div class="letter-wrap">
+<div class="mono" style="color:var(--rust)">A letter · 03</div>
+<h2 style="font:500 clamp(42px,6vw,76px)/1.05 'Playfair Display';margin:18px 0">
+There are things<br><em>i never say enough.</em>
+</h2>
+<div class="letter-title">For the girl I pray for.</div>
+<article class="letter" id="letterText"></article>
+<div class="letter-cta">happiest year-end to us, my loveee. ♡</div>
+</div>
+</section>
+
+<footer class="end">
+<div>
+<div class="mono" style="color:#c58d75;margin-bottom:25px">The last page · not the last chapter</div>
+<h2>there is still so much life i want to spend with you.</h2>
+<p>2026 · AND EVERYTHING THAT COMES AFTER</p>
+</div>
+</footer>
+
+<div class="modal" id="modal">
+<button id="closeModal">Close ✕</button>
+<div id="modalContent"></div>
+</div>
+
+<script>
+const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+let all=[];
+let current=0;
+
+fetch('media.json').then(r=>r.json()).then(data=>{
+all=data;
+renderMonths();
+renderGallery(0);
+});
+
+function renderMonths(){
+let box=document.getElementById('months');
+
+box.innerHTML='<button class="month active" data-month="0"><b>All of it</b><small>2026 · '+all.length+' moments</small></button>'+months.map((m,i)=>{
+let n=all.filter(x=>x.month===i+1).length;
+return `<button class="month" data-month="${i+1}"><b>${m}</b><small>${n} saved moments</small></button>`
+}).join('');
+
+box.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+box.querySelectorAll('button').forEach(x=>x.classList.remove('active'));
+b.classList.add('active');
+renderGallery(+b.dataset.month);
+});
+}
+
+function renderGallery(m){
+current=m;
+let rows=all.filter(x=>!m||x.month===m);
+
+document.getElementById('gallery').innerHTML=rows.map(x=>`
+<figure class="tile" data-id="${x.id}">
+<img loading="lazy" src="${x.poster}" alt="A memory from ${x.date}">
+${x.kind==='video'?'<span class="play">▶</span>':''}
+<figcaption>
+<span>${x.name.replace(/\.[^.]+$/,'')}</span>
+<span>${x.kind==='video'?'MOVIE':'PHOTO'}</span>
+</figcaption>
+</figure>
+`).join('');
+
+document.querySelectorAll('.tile').forEach(t=>{
+t.onclick=()=>openItem(all.find(x=>x.id===t.dataset.id));
+});
+}
+
+function openItem(x){
+let c=document.getElementById('modalContent');
+
+if(x.kind==='video'){
+c.innerHTML=`<video controls autoplay playsinline src="${x.src}" poster="${x.poster}" style="max-width:min(94vw,1100px);max-height:86vh"></video>`;
+}else{
+c.innerHTML=`<img src="${x.src}" alt="${x.name}">`;
+}
+
+document.getElementById('modal').classList.add('opened');
+}
+
+document.getElementById('closeModal').onclick=()=>{
+document.getElementById('modal').classList.remove('opened');
+document.getElementById('modalContent').innerHTML='';
+};
+
+document.getElementById('modal').onclick=e=>{
+if(e.target.id==='modal')document.getElementById('closeModal').click();
+};
+
+fetch('letter.txt').then(r=>r.text()).then(t=>{
+let safe=t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+document.getElementById('letterText').innerHTML=safe.split(/\n\n/).map(p=>'<p>'+p.replace(/\n/g,'<br>')+'</p>').join('');
+});
+
+const song=document.getElementById('song');
+const btn=document.getElementById('songBtn');
+
+btn.onclick=()=>{
+if(song.paused){
+song.play();
+btn.textContent='Pause Mann Mera ♫';
+}else{
+song.pause();
+btn.textContent='Play Mann Mera ♫';
+}
+};
+
+song.onended=()=>btn.textContent='Play Mann Mera ♫';
+</script>
+
+</body>
+</html>
