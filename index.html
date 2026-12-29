@@ -64,8 +64,8 @@ display:block;
 .month small{font:10px 'DM Mono';opacity:.7}
 
 .gallery{columns:3 250px;column-gap:16px}
-.tile{break-inside:avoid;margin:0 0 16px;position:relative;cursor:pointer;background:#ddd2c2;overflow:hidden}
-.tile img{width:100%;height:auto;display:block;transition:transform .5s;min-height:140px;object-fit:cover}
+.tile{break-inside:avoid;margin:0 0 16px;position:relative;cursor:pointer;background:#ddd2c2;overflow:hidden;contain:layout paint}
+.tile img{width:100%;height:auto;display:block;transition:transform .5s;background:#ddd2c2;backface-visibility:hidden}
 .tile:hover img{transform:scale(1.025)}
 .tile figcaption{display:flex;justify-content:space-between;padding:9px 10px;font:10px 'DM Mono';color:#5d584f}
 .tile .play{position:absolute;top:12px;right:12px;border:1px solid #fff9;color:white;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;background:#202a2477}
@@ -227,7 +227,7 @@ let rows=all.filter(x=>!m||x.month===m);
 
 document.getElementById('gallery').innerHTML=rows.map(x=>`
 <figure class="tile" data-id="${x.id}">
-<img loading="lazy" src="${x.poster}" alt="A memory from ${x.date}">
+<img loading="lazy" decoding="async" ${x.w?`width="${x.w}" height="${x.h}"`:''} src="${x.poster}" alt="A memory from ${x.date}">
 ${x.kind==='video'?'<span class="play">▶</span>':''}
 <figcaption>
 <span>${x.name.replace(/\.[^.]+$/,'')}</span>
